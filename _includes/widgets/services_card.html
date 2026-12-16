@@ -1,0 +1,26 @@
+{% if site.data.profile.services or site.data.profile.teaching %}
+<div class="my-3 bg-white shadow-sm rounded-xl">
+    <h6 class="border-bottom border-gray px-3 py-2 mb-0">
+        <i class="fas fa-clipboard-check mr-1"></i> Academic Services &amp; Teaching
+    </h6>
+    <div class="px-3 py-2">
+        <ul class="list-unstyled small mb-0">
+            {% for item in site.data.profile.services %}
+            <li class="py-1">
+                <span class="award-dot mr-2"></span><strong>{{ item.role }}:</strong> <span class="text-secondary">{{ item.venues }}</span>
+            </li>
+            {% endfor %}
+            {% if site.data.profile.teaching %}
+            <li class="py-1">
+                <span class="award-dot mr-2"></span><strong>Teaching Assistant (CUHK):</strong>
+                <span class="text-secondary">
+                    {%- for course in site.data.profile.teaching -%}
+                    {{ course.code }} ({{ course.name }}){% unless forloop.last %}, {% endunless %}
+                    {%- endfor -%}
+                </span>
+            </li>
+            {% endif %}
+        </ul>
+    </div>
+</div>
+{% endif %}

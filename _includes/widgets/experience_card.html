@@ -1,0 +1,91 @@
+{% if site.data.profile.education or site.data.profile.awards %}
+<div class="row mt-3">
+    {% if site.data.profile.education %}
+    <div class="col-12 {% if site.data.profile.awards %}col-lg-6 col-edu-wide mb-3 mb-lg-0{% endif %} d-flex">
+        <div class="w-100 bg-white shadow-sm rounded-xl d-flex flex-column">
+            <h6 class="border-bottom border-gray p-3 mb-0">
+                <i class="fas fa-graduation-cap mr-1"></i> Education
+            </h6>
+            <div class="px-3 py-2 flex-grow-1 d-flex flex-column justify-content-center">
+                {% for item in site.data.profile.education %}
+                <div class="media py-2 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+                    {% if item.logo %}
+                    <div class="org-badge-sm mt-1">
+                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}">
+                    </div>
+                    {% endif %}
+                    <div class="media-body">
+                        <div class="org-item-title">{{ item.name }}</div>
+                        {% if item.dept %}
+                        <div class="small text-secondary">{{ item.dept }}</div>
+                        {% endif %}
+                        <div class="small d-flex justify-content-between align-items-baseline">
+                            <div class="pr-2">{{ item.position }}</div>
+                            <div class="text-muted no-break"><em>{{ item.date }}</em></div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    {% if site.data.profile.awards %}
+    <div class="col-12 {% if site.data.profile.education %}col-lg-6 col-awards-narrow{% endif %} d-flex">
+        <div class="w-100 bg-white shadow-sm rounded-xl d-flex flex-column">
+            <h6 class="border-bottom border-gray p-3 mb-0">
+                <i class="fas fa-award mr-1"></i> Honors &amp; Awards
+            </h6>
+            <div class="px-3 py-3 flex-grow-1 d-flex flex-column justify-content-center">
+                <ul class="list-unstyled small mb-0 award-list">
+                    {% for item in site.data.profile.awards %}
+                    <li class="d-flex justify-content-between align-items-baseline {% unless forloop.last %}mb-2{% endunless %}">
+                        <div {% if item.date %}class="pr-2"{% endif %}>
+                            <span class="award-dot mr-2"></span>{{ item.name }}
+                        </div>
+                        {% if item.date %}
+                        <div class="text-muted no-break"><em>{{ item.date }}</em></div>
+                        {% endif %}
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endif %}
+
+{% if site.data.profile.experience %}
+<div class="my-3 bg-white shadow-sm rounded-xl">
+    <h6 class="border-bottom border-gray p-3 mb-0">
+        <i class="fas fa-briefcase mr-1"></i> Experience
+    </h6>
+    <div class="px-3 py-1">
+        {% for item in site.data.profile.experience %}
+        <div class="media py-2 my-1 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+            {% if item.logo %}
+            <div class="org-badge mr-3 mt-1">
+                <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}">
+            </div>
+            {% endif %}
+            <div class="media-body">
+                <div class="d-flex flex-wrap justify-content-between align-items-baseline">
+                    <div class="org-item-title pr-2">{{ item.name }}</div>
+                    <div class="small text-muted no-break"><em>{{ item.date }}</em></div>
+                </div>
+                <div class="small text-secondary mt-1">
+                    {{ item.position }}{% if item.dept %}<span class="mx-2 text-muted">&middot;</span>{{ item.dept }}{% endif %}
+                </div>
+                {% if item.mentor %}
+                <div class="small text-secondary mt-1">
+                    {{ item.mentor }}
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}

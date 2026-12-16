@@ -1,0 +1,102 @@
+primary_name: "Yi LIU"
+secondary_name: ""
+navbar_name: "Yi LIU"
+
+positions:
+- name: Ph.D. Candidate
+- name: Department of Computer Science and Engineering
+- name: The Chinese University of Hong Kong
+
+email: "1155183733@link.cuhk.edu.hk"
+gscholar: "https://scholar.google.com/citations?hl=zh-CN&user=uqFwTkIAAAAJ"
+github: PeterLau61
+linkedin: yi-liu-801403204
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    Hi! I'm Yi Liu, a final-year Ph.D. candidate in the
+    <a href="https://www.cse.cuhk.edu.hk/">Department of Computer Science and Engineering</a>
+    at <a href="https://www.cuhk.edu.hk/english/index.html">The Chinese University of Hong Kong</a>,
+    supervised by Prof. <a href="https://www.cse.cuhk.edu.hk/people/faculty/qiang-xu/">Qiang Xu</a>.
+    Before that I got my B.Eng. degree in Computer Science and Engineering from
+    <a href="https://www.cuhk.edu.cn/zh-hans">The Chinese University of Hong Kong, Shenzhen</a>,
+    supervised by Prof. <a href="https://sites.google.com/site/baoyuanwu2015/home">Baoyuan Wu</a>.
+  </p>
+  <p>
+    I am currently at <a href="https://www.workbuddy.ai/" target="_blank">Tencent WorkBuddy</a> working on <strong>data flywheels</strong>, <strong>agentic post-training</strong>, and <strong>recursive self-improvement</strong>, leveraging real-world interaction data from production to iteratively improve deployed models in both performance and user experience.
+    In parallel, I explore <strong>agentic EDA</strong>, particularly <strong>RTL generation and optimization</strong>, focusing on how to build and strengthen exploration capabilities in agents.
+    Feel free to reach out if you are interested in discussions or collaborations!
+  </p>
+
+portrait_url: /assets/images/photos/portrait.png
+
+experience:
+- name: Tencent WorkBuddy
+  logo: /assets/images/badges/workbuddy.svg
+  dept: Data Flywheels, Agentic Post-Training, and Recursive Self-Improvement
+  position: Research Intern (Qingyun Talent Program)
+  mentor: 'Director: <a href="https://donghande.github.io/" target="_blank">Hande Dong</a>'
+  date: 2026.06 - Present
+- name: Huawei Hong Kong Research Center (Noah's Ark Lab)
+  logo: /assets/images/badges/huawei.svg
+  dept: Hardware Code Representation Learning and Optimization, Evolutionary Algorithms
+  position: Research Intern
+  mentor: 'Mentors: <a href="https://openreview.net/profile?id=~Lei_Chen26" target="_blank">Dr. Lei Chen</a> and <a href="https://hui-ling-zhen.github.io/hui_ling_zhen/" target="_blank">Dr. Hui-Ling Zhen</a>'
+  date: 2025.02 - 2026.06
+- name: National Center of Technology Innovation for EDA
+  logo: /assets/images/badges/nctieda.png
+  dept: Hardware Code Generation and Understanding
+  position: Research Intern
+  mentor: 'Advisor: <a href="https://www.cse.cuhk.edu.hk/people/faculty/qiang-xu/" target="_blank">Prof. Qiang Xu</a>'
+  date: 2024.05 - 2025.02
+- name: Huawei Noah's Ark Lab
+  logo: /assets/images/badges/noah.png
+  dept: Generative Adversarial Networks
+  position: Research Intern
+  mentor: 'Mentors: <a href="https://scholar.google.com/citations?user=hVnC-jIAAAAJ&hl=zh-CN" target="_blank">Dr. Jiacheng Sun</a> and <a href="https://hu-tianyang.github.io/" target="_blank">Dr. Tianyang Hu</a>'
+  date: 2022.03 - 2022.07
+- name: Shenzhen Research Institute of Big Data
+  logo: /assets/images/badges/sribd.png
+  dept: Adversarial Machine Learning
+  position: Undergraduate Research Assistant
+  mentor: 'Advisor: <a href="https://sites.google.com/site/baoyuanwu2015/home" target="_blank">Prof. Baoyuan Wu</a>'
+  date: 2021.02 - 2022.03
+
+education:
+- name: The Chinese University of Hong Kong
+  logo: /assets/images/badges/cuhk.png
+  dept: Computer Science and Engineering
+  position: Ph.D. Candidate
+  date: 2022.08 - 2027.07 (expected)
+- name: The Chinese University of Hong Kong, Shenzhen
+  logo: /assets/images/badges/cuhk.png
+  dept: Computer Science and Engineering
+  position: B.Eng. (First Class Honours)
+  date: 2018.09 - 2022.07
+
+awards:
+- name: 2nd Place, International Algorithm Case Competition
+  date: "2022"
+- name: Postgraduate Studentship, CUHK
+  date: "2022"
+- name: Undergraduate Research Award, CUHK(SZ)
+  date: "2021, 2022"
+- name: Academic Performance Scholarship, CUHK(SZ)
+  date: "2021"
+- name: Dean's List Award, CUHK(SZ)
+  date: "2019 - 2021"
+- name: Full Tuition Scholarship, CUHK(SZ)
+  date: "2018"
+
+services:
+- role: Reviewer
+  venues: ICLR, ICML, NeurIPS, ACL, AAAI, DAC, IEEE TCAD
+
+teaching:
+- code: ENGG2020
+  name: Digital Logic and Systems
+  role: Teaching Assistant, CUHK
+- code: CSCI1120B
+  name: Introduction to Computing Using C++
+  role: Teaching Assistant, CUHK
