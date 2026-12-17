@@ -1,10 +1,10 @@
 ---
 title: "Learning from Interaction Experience via Localized Context Distillation"
-date: 2026-10-15 00:00:00 +0800
+date: 2027-04-25 00:00:00 +0800
 selected: false
 cover: /assets/images/covers/locd.png
-pub: "Preprint (Under Review)"
-pub_date: "2026"
+pub: "International Conference on Learning Representations (ICLR)"
+pub_date: "2027"
 semantic_scholar_id: ARXIV:2610.21427
 abstract: >-
   Introduces Localized Context Distillation (LoCD), injecting short teacher-revised behavior spans only at critical failure points along the student's own trajectories to learn from interaction experience without exposure bias.
