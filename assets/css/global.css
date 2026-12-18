@@ -69,33 +69,8 @@ h1, h2, h3, h4, h5, h6,
 .vision-diagram-frame svg {
     display: block;
     width: 100%;
-    min-width: 620px;
+    min-width: 580px;
     height: auto;
-}
-
-.vision-callout {
-    font-size: 0.86rem;
-    line-height: 1.55;
-    color: #334155;
-    background: linear-gradient(90deg, #f8faff 0%, #f4fbf8 100%);
-    border: 1px solid #dbeafe;
-    border-left: 3.5px solid #2563eb;
-    border-radius: 0.5rem;
-    padding: 0.62rem 0.85rem;
-}
-
-.vision-callout-tag {
-    display: inline-block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: #1d4ed8;
-    background-color: #dbeafe;
-    border-radius: 0.28rem;
-    padding: 0.08rem 0.45rem;
-    margin-right: 0.4rem;
-    vertical-align: 1px;
 }
 
 .navbar {

@@ -3,212 +3,96 @@
         <h6 class="mb-0 py-1">
             <i class="fas fa-sync-alt mr-1 text-primary"></i> Vision: Self-Evolving Agentic Systems
         </h6>
-        <span class="vision-header-pill my-1">Model &ndash; Product Co-Evolution</span>
+        <span class="vision-header-pill my-1">Closed-Loop Flywheel</span>
     </div>
 
     <div class="px-3 pt-3 pb-3">
         <p class="vision-lead mb-3">
-            My overarching goal is to build <strong>self-evolving agentic systems</strong> that learn continuously from real-world deployment&mdash;closing the loop from everyday user interactions and reworks to co-evolve both <strong>agent foundation models</strong> and <strong>product harnesses</strong>.
+            My long-term goal is to build <strong>self-evolving agentic systems</strong> that continuously improve through real-world use, turning everyday interaction data into a closed-loop flywheel for both <strong>foundation models</strong> and <strong>agent products</strong>.
         </p>
 
         <div class="vision-diagram-frame">
-            <svg viewBox="0 0 880 456" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Model-Product Co-Evolution Data Flywheel at Tencent WorkBuddy">
+            <svg viewBox="0 0 860 368" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Continuous Model and Product Co-Evolution Loop at WorkBuddy">
                 <defs>
-                    <pattern id="wb-dot-grid" width="18" height="18" patternUnits="userSpaceOnUse">
-                        <circle cx="2" cy="2" r="0.85" fill="#CBD5E1" fill-opacity="0.45"/>
-                    </pattern>
-
-                    <linearGradient id="wb-canvas-bg" x1="0" y1="0" x2="880" y2="456" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#F8FAFF"/>
-                        <stop offset="50%" stop-color="#FFFFFF"/>
-                        <stop offset="100%" stop-color="#F6FBF9"/>
+                    <linearGradient id="wb-loop-bg" x1="0" y1="0" x2="860" y2="368" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FAFBFD"/>
+                        <stop offset="100%" stop-color="#F7FBF9"/>
                     </linearGradient>
 
-                    <linearGradient id="wb-model-zone" x1="16" y1="14" x2="308" y2="380" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#EFF6FF" stop-opacity="0.72"/>
-                        <stop offset="100%" stop-color="#EEF2FF" stop-opacity="0.42"/>
-                    </linearGradient>
-
-                    <linearGradient id="wb-prod-zone" x1="572" y1="14" x2="864" y2="380" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#ECFDF5" stop-opacity="0.72"/>
-                        <stop offset="100%" stop-color="#F0FDFA" stop-opacity="0.42"/>
-                    </linearGradient>
-
-                    <linearGradient id="wb-hub-ring" x1="354" y1="108" x2="526" y2="310" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#2563EB"/>
-                        <stop offset="50%" stop-color="#0EA5E9"/>
-                        <stop offset="100%" stop-color="#059669"/>
-                    </linearGradient>
-
-                    <linearGradient id="wb-synergy-grad" x1="162" y1="420" x2="718" y2="420" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#2563EB"/>
-                        <stop offset="100%" stop-color="#059669"/>
-                    </linearGradient>
-
-                    <filter id="wb-card-shadow" x="-8%" y="-8%" width="116%" height="122%">
-                        <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#0F172A" flood-opacity="0.06"/>
+                    <filter id="wb-node-shadow" x="-8%" y="-10%" width="116%" height="126%">
+                        <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.045"/>
                     </filter>
 
-                    <filter id="wb-hub-shadow" x="-12%" y="-10%" width="124%" height="126%">
-                        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.10"/>
-                    </filter>
-
-                    <marker id="wb-arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto">
-                        <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#2563EB"/>
+                    <marker id="wb-arc-blue" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2" fill="none" stroke="#5B8DEF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                     </marker>
 
-                    <marker id="wb-arrow-emerald" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto">
-                        <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#059669"/>
+                    <marker id="wb-arc-teal" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2" fill="none" stroke="#34A88E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                     </marker>
 
-                    <marker id="wb-arrow-synergy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto">
-                        <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#2563EB"/>
+                    <marker id="wb-arc-green" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2" fill="none" stroke="#0D8A6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                     </marker>
                 </defs>
 
-                <!-- Base Canvas -->
-                <rect x="1" y="1" width="878" height="454" rx="12" fill="url(#wb-canvas-bg)" stroke="#E2E8F0" stroke-width="1"/>
-                <rect x="1" y="1" width="878" height="454" rx="12" fill="url(#wb-dot-grid)"/>
+                <!-- Subtle Clean Canvas -->
+                <rect x="1" y="1" width="858" height="366" rx="12" fill="url(#wb-loop-bg)" stroke="#EDF2F7" stroke-width="1"/>
 
-                <!-- Left Zone: Model Evolution Loop (Primary Focus) -->
-                <rect x="16" y="14" width="292" height="366" rx="12" fill="url(#wb-model-zone)" stroke="#BFDBFE" stroke-width="1.25"/>
-                <text x="30" y="38" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.6" fill="#1E40AF">MODEL FLYWHEEL</text>
-                <rect x="184" y="23" width="110" height="21" rx="10.5" fill="#2563EB"/>
-                <text x="239" y="37" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.8" font-weight="700" letter-spacing="0.4" fill="#FFFFFF">PRIMARY FOCUS</text>
+                <!-- Four Clockwise Continuous Ring Arcs -->
+                <!-- 01 (Top) -> 02 (Right) -->
+                <path d="M 564 52 C 650 56, 702 94, 710 140" fill="none" stroke="#5B8DEF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#wb-arc-blue)"/>
 
-                <!-- Right Zone: Product & Harness Co-Evolution Loop -->
-                <rect x="572" y="14" width="292" height="366" rx="12" fill="url(#wb-prod-zone)" stroke="#A7F3D0" stroke-width="1.25"/>
-                <text x="586" y="38" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.6" fill="#065F46">PRODUCT FLYWHEEL</text>
-                <rect x="750" y="23" width="100" height="21" rx="10.5" fill="#059669"/>
-                <text x="800" y="37" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.8" font-weight="700" letter-spacing="0.4" fill="#FFFFFF">CO-EVOLUTION</text>
+                <!-- 02 (Right) -> 03 (Bottom) -->
+                <path d="M 710 228 C 702 274, 650 312, 564 316" fill="none" stroke="#34A88E" stroke-width="2.2" stroke-linecap="round" marker-end="url(#wb-arc-teal)"/>
 
-                <!-- Flow Connectors: Hub <-> Left Model Loop -->
-                <path d="M 356 148 C 328 148, 324 96, 298 96" fill="none" stroke="#2563EB" stroke-width="2.1" marker-end="url(#wb-arrow-blue)"/>
-                <line x1="162" y1="134" x2="162" y2="168" stroke="#2563EB" stroke-width="2.1" marker-end="url(#wb-arrow-blue)"/>
-                <line x1="162" y1="248" x2="162" y2="282" stroke="#2563EB" stroke-width="2.1" marker-end="url(#wb-arrow-blue)"/>
-                <path d="M 294 324 C 324 324, 328 272, 352 272" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="5.5 3.5" marker-end="url(#wb-arrow-blue)"/>
+                <!-- 03 (Bottom) -> 04 (Left) -->
+                <path d="M 296 316 C 210 312, 158 274, 150 228" fill="none" stroke="#34A88E" stroke-width="2.2" stroke-linecap="round" marker-end="url(#wb-arc-teal)"/>
 
-                <!-- Flow Connectors: Hub <-> Right Product Loop -->
-                <path d="M 524 148 C 552 148, 556 96, 582 96" fill="none" stroke="#059669" stroke-width="2.1" marker-end="url(#wb-arrow-emerald)"/>
-                <line x1="718" y1="134" x2="718" y2="168" stroke="#059669" stroke-width="2.1" marker-end="url(#wb-arrow-emerald)"/>
-                <line x1="718" y1="248" x2="718" y2="282" stroke="#059669" stroke-width="2.1" marker-end="url(#wb-arrow-emerald)"/>
-                <path d="M 586 324 C 556 324, 552 272, 528 272" fill="none" stroke="#059669" stroke-width="2.1" stroke-dasharray="5.5 3.5" marker-end="url(#wb-arrow-emerald)"/>
+                <!-- 04 (Left) -> 01 (Top): Verified Rollout -->
+                <path d="M 150 140 C 158 94, 210 56, 296 52" fill="none" stroke="#0D8A6A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6.5 4.5" marker-end="url(#wb-arc-green)"/>
+                <text x="160" y="76" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">Verified Rollout</text>
 
-                <!-- Top & Bottom Corridor Callout Pills -->
-                <rect x="313" y="56" width="120" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-                <text x="373" y="70.5" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.2" font-weight="700" fill="#1D4ED8">Logs &amp; Reworks</text>
+                <!-- Center Hub: WorkBuddy -->
+                <g filter="url(#wb-node-shadow)">
+                    <rect x="334" y="119" width="192" height="130" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+                </g>
+                <image x="408" y="133" width="44" height="44" href="{{ '/assets/images/badges/workbuddy.svg' | relative_url }}" xlink:href="{{ '/assets/images/badges/workbuddy.svg' | relative_url }}"/>
+                <text x="430" y="202" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">Continuous Iteration</text>
+                <text x="430" y="223" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" font-weight="600" fill="#64748B">WorkBuddy &middot; Model &amp; Product</text>
 
-                <rect x="447" y="56" width="120" height="22" rx="11" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
-                <text x="507" y="70.5" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.2" font-weight="700" fill="#047857">UX &amp; Task Signals</text>
-
-                <rect x="311" y="336" width="122" height="22" rx="11" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
-                <text x="372" y="350.5" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.2" font-weight="700" fill="#1D4ED8">&#10003; Verified Model</text>
-
-                <rect x="447" y="336" width="122" height="22" rx="11" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
-                <text x="508" y="350.5" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.2" font-weight="700" fill="#047857">&#8635; Product Release</text>
-
-                <!-- Left Stage Cards: Model Flywheel (01, 02, 03) -->
-                <!-- M1 -->
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="30" y="58" width="264" height="76" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.2"/>
-                    <rect x="30" y="58" width="4.5" height="76" rx="2.2" fill="#2563EB"/>
-                    <rect x="44" y="69" width="24" height="19" rx="5" fill="#EFF6FF"/>
-                    <text x="56" y="82" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="800" fill="#1D4ED8">01</text>
-                    <text x="75" y="82.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Signal &amp; Rework Mining</text>
-                    <text x="44" y="103.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">Capture tool trajectories, outcomes &amp;</text>
-                    <text x="44" y="120" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">user corrections from live sessions</text>
+                <!-- 01 Top: Real-World Execution -->
+                <g filter="url(#wb-node-shadow)">
+                    <rect x="304" y="18" width="252" height="68" rx="11" fill="#F0F6FF" stroke="#D8E6FF" stroke-width="1.2"/>
+                    <text x="324" y="45" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="800" fill="#2563EB">01</text>
+                    <text x="349" y="45" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Real-World Execution</text>
+                    <text x="324" y="67" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#475569">Serve real user tasks in production</text>
                 </g>
 
-                <!-- M2 -->
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="30" y="172" width="264" height="76" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.2"/>
-                    <rect x="30" y="172" width="4.5" height="76" rx="2.2" fill="#2563EB"/>
-                    <rect x="44" y="183" width="24" height="19" rx="5" fill="#EFF6FF"/>
-                    <text x="56" y="196" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="800" fill="#1D4ED8">02</text>
-                    <text x="75" y="196.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Skill &amp; Action Distillation</text>
-                    <text x="44" y="217.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">Localize key steps; reconstruct clean</text>
-                    <text x="44" y="234" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">actions &amp; internalize runtime skills</text>
+                <!-- 02 Right: Trajectories & Feedback -->
+                <g filter="url(#wb-node-shadow)">
+                    <rect x="584" y="150" width="252" height="68" rx="11" fill="#F0F6FF" stroke="#D8E6FF" stroke-width="1.2"/>
+                    <text x="604" y="177" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="800" fill="#2563EB">02</text>
+                    <text x="629" y="177" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Trajectories &amp; Feedback</text>
+                    <text x="604" y="199" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#475569">Capture action traces &amp; user signals</text>
                 </g>
 
-                <!-- M3 -->
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="30" y="286" width="264" height="76" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.2"/>
-                    <rect x="30" y="286" width="4.5" height="76" rx="2.2" fill="#2563EB"/>
-                    <rect x="44" y="297" width="24" height="19" rx="5" fill="#EFF6FF"/>
-                    <text x="56" y="310" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="800" fill="#1D4ED8">03</text>
-                    <text x="75" y="310.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Post-Training &amp; Gated Eval</text>
-                    <text x="44" y="331.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">SFT &amp; on-policy RL; gate on task win</text>
-                    <text x="44" y="348" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">rate, capability &amp; online A/B friction</text>
+                <!-- 03 Bottom: Signal & Insight Curation -->
+                <g filter="url(#wb-node-shadow)">
+                    <rect x="304" y="282" width="252" height="68" rx="11" fill="#EEFAF5" stroke="#CBECE0" stroke-width="1.2"/>
+                    <text x="324" y="309" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="800" fill="#0D8A6A">03</text>
+                    <text x="349" y="309" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Signal &amp; Insight Curation</text>
+                    <text x="324" y="331" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#475569">Distill training data &amp; product insights</text>
                 </g>
 
-                <!-- Right Stage Cards: Product Flywheel (P1, P2, P3) -->
-                <!-- P1 -->
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="586" y="58" width="264" height="76" rx="10" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1.2"/>
-                    <rect x="586" y="58" width="4.5" height="76" rx="2.2" fill="#059669"/>
-                    <rect x="600" y="69" width="24" height="19" rx="5" fill="#ECFDF5"/>
-                    <text x="612" y="82" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="800" fill="#047857">P1</text>
-                    <text x="631" y="82.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Friction &amp; Task Diagnosis</text>
-                    <text x="600" y="103.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">Surface UX bottlenecks, context gaps</text>
-                    <text x="600" y="120" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">&amp; recurring coding / office workflows</text>
-                </g>
-
-                <!-- P2 -->
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="586" y="172" width="264" height="76" rx="10" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1.2"/>
-                    <rect x="586" y="172" width="4.5" height="76" rx="2.2" fill="#059669"/>
-                    <rect x="600" y="183" width="24" height="19" rx="5" fill="#ECFDF5"/>
-                    <text x="612" y="196" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="800" fill="#047857">P2</text>
-                    <text x="631" y="196.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Harness &amp; Skill Co-Design</text>
-                    <text x="600" y="217.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">Evolve agent scaffolds, reusable SKILL</text>
-                    <text x="600" y="234" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">modules, tools &amp; context engineering</text>
-                </g>
-
-                <!-- P3 -->
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="586" y="286" width="264" height="76" rx="10" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1.2"/>
-                    <rect x="586" y="286" width="4.5" height="76" rx="2.2" fill="#059669"/>
-                    <rect x="600" y="297" width="24" height="19" rx="5" fill="#ECFDF5"/>
-                    <text x="612" y="310" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="800" fill="#047857">P3</text>
-                    <text x="631" y="310.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Workflow &amp; UX Iteration</text>
-                    <text x="600" y="331.5" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">Ship low-friction interaction UX that</text>
-                    <text x="600" y="348" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#475569">unlocks higher-ceiling trajectories</text>
-                </g>
-
-                <!-- Center Nexus: WorkBuddy Live Production Agent -->
-                <g filter="url(#wb-hub-shadow)">
-                    <rect x="356" y="108" width="168" height="202" rx="16" fill="#FFFFFF" stroke="url(#wb-hub-ring)" stroke-width="2"/>
-                </g>
-
-                <!-- Mascot Pedestal & Authentic WorkBuddy Elements -->
-                <circle cx="440" cy="158" r="37" fill="#F3F5FA" stroke="#E2E8F0" stroke-width="1"/>
-                <image x="403" y="121" width="74" height="74" href="{{ '/assets/images/badges/workbuddy-mascot.png' | relative_url }}" xlink:href="{{ '/assets/images/badges/workbuddy-mascot.png' | relative_url }}"/>
-                <circle cx="468" cy="184" r="11.5" fill="#FFFFFF"/>
-                <image x="458" y="174" width="20" height="20" href="{{ '/assets/images/badges/workbuddy.svg' | relative_url }}" xlink:href="{{ '/assets/images/badges/workbuddy.svg' | relative_url }}"/>
-
-                <text x="440" y="216" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">WorkBuddy</text>
-                <text x="440" y="232.5" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="700" fill="#059669">LIVE PRODUCTION AGENT</text>
-
-                <rect x="370" y="244" width="140" height="23" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
-                <text x="440" y="259" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Coding &middot; Office &middot; Skills</text>
-
-                <rect x="370" y="273" width="140" height="23" rx="6" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
-                <text x="440" y="288" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" fill="#0369A1">Real User Tasks &amp; Loops</text>
-
-                <!-- Bottom Cross-Loop Synergy Bridge (Product Scaffolds -> Model Internalization) -->
-                <path d="M 718 380 L 718 410 Q 718 421 706 421 L 688 421" fill="none" stroke="#059669" stroke-width="1.9" stroke-dasharray="4 3"/>
-                <path d="M 192 421 L 174 421 Q 162 421 162 410 L 162 384" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-dasharray="4 3" marker-end="url(#wb-arrow-synergy)"/>
-
-                <g filter="url(#wb-card-shadow)">
-                    <rect x="192" y="404" width="496" height="34" rx="17" fill="#FFFFFF" stroke="url(#wb-synergy-grad)" stroke-width="1.4"/>
-                    <text x="440" y="425" text-anchor="middle" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.4" fill="#334155"><tspan font-weight="800" fill="#1E40AF">Skill &amp; Scaffold Internalization:</tspan><tspan> Product harnesses seed richer trajectories for model training</tspan></text>
+                <!-- 04 Left: Model & Product Iteration -->
+                <g filter="url(#wb-node-shadow)">
+                    <rect x="24" y="150" width="252" height="68" rx="11" fill="#EEFAF5" stroke="#CBECE0" stroke-width="1.2"/>
+                    <text x="44" y="177" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="800" fill="#0D8A6A">04</text>
+                    <text x="69" y="177" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Model &amp; Product Iteration</text>
+                    <text x="44" y="199" font-family="Lato, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#475569">Co-evolve agent models &amp; product UX</text>
                 </g>
             </svg>
-        </div>
-
-        <div class="vision-callout mt-3">
-            <span class="vision-callout-tag">Current Focus</span>
-            From a single user rework to the next learning cycle: advancing <strong>agentic post-training</strong> (trajectory reconstruction, skill internalization, and on-policy self-distillation) while co-iterating <strong>WorkBuddy&rsquo;s agent harness and UX</strong> for compound gains in capability and user experience.
         </div>
     </div>
 </div>
