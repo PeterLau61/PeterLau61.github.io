@@ -24,8 +24,9 @@ short_bio: >-
     supervised by Prof. <a href="https://sites.google.com/site/baoyuanwu2015/home">Baoyuan Wu</a>.
   </p>
   <p>
-    I am currently at <a href="https://www.workbuddy.ai/" target="_blank">Tencent WorkBuddy</a> working on <strong>data flywheels</strong>, <strong>agentic post-training</strong>, and <strong>recursive self-improvement</strong>, leveraging real-world interaction data from production to iteratively improve deployed models in both performance and user experience.
-    In parallel, I explore <strong>agentic EDA</strong>, particularly <strong>RTL generation and optimization</strong>, focusing on how to build and strengthen exploration capabilities in agents.
+    I am currently at <a href="https://www.workbuddy.ai/" target="_blank">Tencent WorkBuddy</a> building <strong>data flywheels</strong> for <strong>self-evolving agentic systems</strong>.
+    While my primary focus lies in <strong>agentic post-training</strong> and <strong>recursive self-improvement</strong>&mdash;turning real-world interaction trajectories and user corrections into decision-level supervision&mdash;we also <strong>co-evolve the WorkBuddy product itself</strong> (including agent harnesses, reusable skills, and interaction workflows) alongside the underlying models to continuously elevate both capability and user experience.
+    In parallel, I explore <strong>agentic EDA</strong>, particularly <strong>RTL generation and optimization</strong>, focusing on strengthening autonomous exploration in domain-specialized agents.
     Feel free to reach out if you are interested in discussions or collaborations!
   </p>
 

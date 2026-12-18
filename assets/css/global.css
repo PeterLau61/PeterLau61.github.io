@@ -42,6 +42,62 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 400;
 }
 
+.vision-lead {
+    font-size: 0.94rem;
+    line-height: 1.58;
+    color: #334155;
+}
+
+.vision-header-pill {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #047857;
+    background: linear-gradient(90deg, #eff6ff 0%, #ecfdf5 100%);
+    border: 1px solid #a7f3d0;
+    border-radius: 999px;
+    padding: 0.18rem 0.68rem;
+}
+
+.vision-diagram-frame {
+    border-radius: 0.65rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.vision-diagram-frame svg {
+    display: block;
+    width: 100%;
+    min-width: 620px;
+    height: auto;
+}
+
+.vision-callout {
+    font-size: 0.86rem;
+    line-height: 1.55;
+    color: #334155;
+    background: linear-gradient(90deg, #f8faff 0%, #f4fbf8 100%);
+    border: 1px solid #dbeafe;
+    border-left: 3.5px solid #2563eb;
+    border-radius: 0.5rem;
+    padding: 0.62rem 0.85rem;
+}
+
+.vision-callout-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #1d4ed8;
+    background-color: #dbeafe;
+    border-radius: 0.28rem;
+    padding: 0.08rem 0.45rem;
+    margin-right: 0.4rem;
+    vertical-align: 1px;
+}
+
 .navbar {
     background-color: rgba(255, 255, 255, 0.6) !important;
     backdrop-filter: blur(16px);
